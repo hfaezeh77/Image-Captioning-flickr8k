@@ -1,7 +1,7 @@
 # Flickr8k Captioning — CNN→RNN (Baseline)
 
 This is a **step‑by‑step baseline** for image captioning using a **pretrained CNN encoder (EfficientNet‑B0)** and an **LSTM decoder**.  
-It matches your project's *first requirement* (CNN–RNN baseline) and includes:
+It includes:
 - Text cleaning + tokenization + vocabulary with special tokens `<pad> <sos> <eos> <unk>`
 - Train/val/test split (80/10/10) with zero image leakage
 - PyTorch `Dataset`/`DataLoader` with padding collate
