@@ -1,0 +1,22 @@
+cd /Users/faezehhosseini/Downloads/flickr8k_captioning_baseline
+
+cat > .gitignore << 'EOF'
+# Python cache
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints/
+
+# Virtual env
+.venv/
+
+# Datasets (large)
+Datasets/
+Flickr8k*/ 
+
+# Training artifacts
+checkpoints/
+outputs/
+
+# OS junk
+.DS_Store
+EOF
